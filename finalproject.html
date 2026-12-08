@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web kasir kedai kopi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body class="bg-light">
+    <div class="container mt-5">
+        <h1 class="text-center mb-5 fw-bold text-primary">🍵kasir kedai opi</h1>
+        <div id="halamanutma">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card shadow-sm mb-4">
+                        <div class="card-header bg-primary text-white">
+                            <h4>Daftar Menu</h4>
+                        </div>
+                        <div class="card-body">
+                            <div id="areamenu"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card shadow-sm mb-4">
+                        <div class="card-header bg-success text-white">
+                            <h4>Daftar belanja</h4>
+                        </div>
+                        <div class="card-body">
+                            <div id="areakeranjang"></div>
+                        </div>
+                        <div class="card-footer">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <h5 class="mb-0">Total</h5>
+                                <h4 class="mb-0 text-success fw-bold" id="totalharga">Rp.0</h4>
+                            </div>
+                            <div>
+                                <button onclick="prosescheckout()" class="btn btn-success w-100 btn-lg">
+                                    bayar sekarang
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="halamanstruk" class="d-none">
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <div class="card shadow">
+                        <div class="card-body text-center p-5">
+                            <h2 class="text-success fw-bold mb-4">✅Success</h2>
+                            <h5 class="text-muted">Rangkuman Pensanan Anda :</h5>
+                            <hr>
+                            <div id="detailstruk" class="text-start mb-4"></div>
+                            <hr>
+                            <button onclick="pesananselesai()" class="btn btn-primary w-100">Selesaikan & Buat Pesanan Baru</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="finalproject.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
